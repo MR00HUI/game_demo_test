@@ -1,0 +1,21 @@
+# 本地凭据与私钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 测试临时目录与日志
+tests/.tmp-*/
+dev-tests/.tmp-*/
+*.log
+
+# 依赖、编辑器与系统文件
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

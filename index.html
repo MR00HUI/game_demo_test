@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>斗蛐蛐 Demo</title>
+  <link rel="stylesheet" href="src/ui/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="page-header">
+      <h1>斗蛐蛐</h1>
+      <p class="seed-line">本局种子：<span id="current-seed">—</span></p>
+    </header>
+
+    <section class="section" aria-labelledby="candidates-title">
+      <h2 id="candidates-title">选择一只蛐蛐</h2>
+      <div id="candidate-list" class="candidate-list"></div>
+    </section>
+
+    <section class="section arena" aria-label="对战双方">
+      <article id="player-panel" class="fighter-panel">
+        <h2 class="side-title"><span class="cricket-icon" aria-hidden="true">🦗</span>己方</h2>
+        <p class="fighter-name">未选择</p>
+        <dl class="stats">
+          <div class="stat"><dt>牙口</dt><dd data-stat="tooth">—</dd></div>
+          <div class="stat"><dt>甲壳</dt><dd data-stat="shell">—</dd></div>
+          <div class="stat"><dt>身法</dt><dd data-stat="speed">—</dd></div>
+          <div class="stat"><dt>体力</dt><dd data-stat="stamina">—</dd></div>
+        </dl>
+        <div class="stamina-line">
+          <span>体力条</span>
+          <span class="stamina-text">—</span>
+        </div>
+        <div class="stamina-track"><div class="stamina-fill"></div></div>
+      </article>
+
+      <article id="opponent-panel" class="fighter-panel">
+        <h2 class="side-title"><span class="cricket-icon" aria-hidden="true">🦗</span>对手</h2>
+        <p class="fighter-name">未选择</p>
+        <dl class="stats">
+          <div class="stat"><dt>牙口</dt><dd data-stat="tooth">—</dd></div>
+          <div class="stat"><dt>甲壳</dt><dd data-stat="shell">—</dd></div>
+          <div class="stat"><dt>身法</dt><dd data-stat="speed">—</dd></div>
+          <div class="stat"><dt>体力</dt><dd data-stat="stamina">—</dd></div>
+        </dl>
+        <div class="stamina-line">
+          <span>体力条</span>
+          <span class="stamina-text">—</span>
+        </div>
+        <div class="stamina-track"><div class="stamina-fill"></div></div>
+      </article>
+    </section>
+
+    <section class="section controls" aria-label="操作">
+      <button id="start-battle" type="button" disabled hidden>开战</button>
+      <button id="replay" type="button" hidden>再来一局</button>
+    </section>
+
+    <section id="result" class="section result-section" aria-labelledby="result-title" hidden>
+      <h2 id="result-title">战斗结果</h2>
+      <p id="result-text"></p>
+    </section>
+
+    <section class="section" aria-labelledby="battle-log-title">
+      <h2 id="battle-log-title">战斗日志</h2>
+      <ol id="battle-log" class="battle-log"></ol>
+    </section>
+  </main>
+
+  <script src="src/core/rng.js"></script>
+  <script src="src/core/names.js"></script>
+  <script src="src/core/crickets.js"></script>
+  <script src="src/core/battle.js"></script>
+  <script src="src/ui/app.js"></script>
+</body>
+</html>

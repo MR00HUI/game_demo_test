@@ -1,0 +1,255 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f1e8;
+  color: #2c2418;
+  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  line-height: 1.5;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+}
+
+.page-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 2px solid #b9a77c;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+h2 {
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+
+.seed-line {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #5c4b2f;
+}
+
+#current-seed {
+  font-family: "Consolas", "Courier New", monospace;
+  font-weight: 700;
+  color: #3a2f1c;
+}
+
+.section {
+  margin-bottom: 24px;
+}
+
+.candidate-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.candidate-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #b9a77c;
+  border-radius: 10px;
+  background: #fffdf6;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.candidate-card:hover:enabled,
+.candidate-card:focus-visible {
+  border-color: #7a5c2e;
+  background: #fff8e8;
+}
+
+.candidate-card:disabled {
+  cursor: default;
+}
+
+.candidate-card:disabled:not(.selected) {
+  opacity: 0.55;
+}
+
+.candidate-card.selected {
+  border-color: #7a5c2e;
+  background: #f7e9c8;
+}
+
+.cricket-icon {
+  font-size: 24px;
+  line-height: 1;
+  margin-right: 6px;
+}
+
+.candidate-label {
+  font-size: 12px;
+  color: #7b6a4b;
+}
+
+.candidate-name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.candidate-stats {
+  font-size: 13px;
+  color: #4a3c26;
+}
+
+.arena {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.fighter-panel {
+  padding: 16px;
+  border: 1px solid #cbbd9a;
+  border-radius: 10px;
+  background: #fffdf6;
+}
+
+.side-title {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.fighter-name {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.stat {
+  padding: 6px;
+  border-radius: 6px;
+  background: #f1ead8;
+  text-align: center;
+}
+
+.stat dt {
+  font-size: 12px;
+  color: #7b6a4b;
+}
+
+.stat dd {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.stamina-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #5c4b2f;
+}
+
+.stamina-track {
+  height: 12px;
+  margin-top: 4px;
+  border-radius: 6px;
+  background: #e2d8bf;
+  overflow: hidden;
+}
+
+.stamina-fill {
+  width: 0%;
+  height: 100%;
+  background: #5f8f45;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  min-height: 42px;
+}
+
+button {
+  font: inherit;
+}
+
+#start-battle,
+#replay {
+  padding: 9px 22px;
+  border: 0;
+  border-radius: 8px;
+  background: #5a3f23;
+  color: #fffdf6;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#start-battle:hover:enabled,
+#replay:hover:enabled {
+  background: #3e2b17;
+}
+
+#start-battle:disabled {
+  background: #a99a80;
+  cursor: not-allowed;
+}
+
+.result-section {
+  padding: 14px 16px;
+  border: 2px solid #7a5c2e;
+  border-radius: 10px;
+  background: #fff3d6;
+}
+
+#result-text {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.battle-log {
+  margin: 0;
+  padding-left: 26px;
+  max-height: 320px;
+  overflow-y: auto;
+  border: 1px solid #cbbd9a;
+  border-radius: 10px;
+  background: #fffdf6;
+  min-height: 44px;
+}
+
+.battle-log li {
+  padding: 5px 8px 5px 0;
+  border-bottom: 1px solid #eee3c8;
+}
+
+.battle-log li:last-child {
+  border-bottom: 0;
+}
